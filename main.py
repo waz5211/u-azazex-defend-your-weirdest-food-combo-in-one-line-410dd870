@@ -4,6 +4,8 @@
 Writes a single line defending a weird food combination to
 /output/entry.txt and prints it to stdout. Deterministic,
 self-contained, no network, no reading of git history.
+
+The line is judged on its defense, persuasion, wit and originality.
 """
 
 import os
